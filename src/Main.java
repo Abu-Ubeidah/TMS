@@ -34,6 +34,9 @@ public class Main {
             System.out.println("Cold");
         }
     }
+
+
+
     public static void task3(){
         Scanner sc = new Scanner(System.in);
         System.out.print("Введите число: ");
