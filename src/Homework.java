@@ -59,7 +59,7 @@ public class Homework {
                 System.out.print(board[i][j] + " ");
             }
 
-            
+
             System.out.println();
         }
 
